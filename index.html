@@ -1,0 +1,180 @@
+#Code by SOPC_GROUP
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài Thuyết Trình - Vai Trò Của Kỹ Năng Mềm Đối Với Tuổi Trẻ</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ff4b2b, #ffcc00, #2196f3);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    color: #fff;
+    overflow: hidden;
+  }
+
+  @keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+  }
+
+  .slide {
+    display: none;
+    height: 100vh;
+    padding: 60px 80px;
+    text-align: center;
+    transition: opacity 1s ease-in-out;
+  }
+
+  .active {
+    display: block;
+    animation: fadeIn 1.2s;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+
+  h1 {
+    font-size: 2.8em;
+    margin-bottom: 25px;
+    text-shadow: 3px 3px 10px #000;
+  }
+
+  p {
+    font-size: 1.25em;
+    line-height: 1.8;
+    max-width: 950px;
+    margin: 0 auto;
+    text-align: justify;
+  }
+
+  img {
+    width: 420px;
+    border-radius: 20px;
+    margin: 25px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  }
+
+  .btn {
+    position: fixed;
+    bottom: 20px;
+    right: 40px;
+    background: rgba(255,255,255,0.25);
+    border: none;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .btn:hover {
+    background: rgba(255,255,255,0.6);
+    color: #ff4b2b;
+  }
+
+  /* Lá vàng rơi */
+  .leaf {
+    position: fixed;
+    top: -10%;
+    width: 30px;
+    height: 30px;
+    background-image: url('https://cdn-icons-png.flaticon.com/512/415/415733.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.8;
+    animation: fall linear infinite;
+    z-index: 1;
+  }
+
+  @keyframes fall {
+    0% {transform: translateY(0) rotate(0deg);}
+    100% {transform: translateY(110vh) rotate(360deg);}
+  }
+</style>
+</head>
+<body>
+
+<div class="slide active">
+  <h1>Vai Trò Của Kỹ Năng Mềm Đối Với Tuổi Trẻ</h1>
+  <img src="https://cdn.pixabay.com/photo/2017/01/10/19/05/teamwork-1967892_1280.jpg" alt="Teamwork">
+  <p>Kính chào quý thầy cô và các bạn. Tôi là <b>Lành Quốc Tường</b>, hôm nay tôi xin trình bày về một chủ đề vô cùng quan trọng: <b>Vai trò của Kỹ năng mềm đối với tuổi trẻ</b>. Trong thời đại hội nhập, công nghệ phát triển nhanh như vũ bão, nhiều người cho rằng chỉ cần giỏi chuyên môn là đủ. Nhưng sự thật không phải vậy. Để thành công, con người cần nhiều hơn kiến thức – đó là <b>kỹ năng mềm</b>: khả năng giao tiếp, ứng xử, hợp tác, và quản lý cảm xúc. Đây chính là chiếc chìa khóa mở ra cánh cửa thành công trong học tập, công việc và cuộc sống.</p>
+</div>
+
+<div class="slide">
+  <h1>Kỹ Năng Mềm Là Gì?</h1>
+  <img src="https://cdn.pixabay.com/photo/2016/10/25/18/23/success-1763645_1280.jpg" alt="Kỹ năng mềm là gì">
+  <p>Kỹ năng mềm là tập hợp những năng lực thuộc về trí tuệ cảm xúc, tính cách, thái độ và khả năng tương tác xã hội. Không giống kỹ năng cứng – vốn có thể học trong trường lớp – kỹ năng mềm hình thành qua trải nghiệm thực tế. Chúng bao gồm kỹ năng giao tiếp, làm việc nhóm, giải quyết vấn đề, tư duy phản biện, khả năng thích ứng và quản lý thời gian. Chính kỹ năng mềm giúp con người hòa nhập, hợp tác, và phát triển bền vững trong xã hội đầy cạnh tranh.</p>
+</div>
+
+<div class="slide">
+  <h1>Mối Liên Hệ Giữa Kỹ Năng Mềm Và Sự Thành Công</h1>
+  <img src="https://cdn.pixabay.com/photo/2017/03/23/12/45/success-2167826_1280.jpg" alt="Thành công">
+  <p>Nhiều nghiên cứu khẳng định rằng kỹ năng mềm quyết định đến 75% sự thành công của mỗi người, trong khi kỹ năng cứng chỉ chiếm khoảng 25%. Một người có thể rất giỏi chuyên môn, nhưng nếu thiếu khả năng giao tiếp, đồng cảm và làm việc nhóm, họ khó đạt được hiệu quả trong công việc. Ngược lại, những ai có kỹ năng mềm tốt thường dễ dàng thích ứng, tạo được niềm tin và gắn kết với người khác, từ đó mở ra nhiều cơ hội phát triển hơn.</p>
+</div>
+
+<div class="slide">
+  <h1>Vai Trò Cụ Thể Của Kỹ Năng Mềm</h1>
+  <img src="https://cdn.pixabay.com/photo/2016/10/23/14/30/meeting-1763801_1280.jpg" alt="Giao tiếp và hợp tác">
+  <p><b>Thứ nhất</b>, kỹ năng mềm là nền tảng của giao tiếp và hợp tác. Một lời nói khéo léo, một hành động lắng nghe có thể mở ra mối quan hệ bền lâu.  
+  <b>Thứ hai</b>, kỹ năng mềm giúp chúng ta làm việc nhóm hiệu quả, biết lắng nghe và tôn trọng ý kiến khác biệt.  
+  <b>Thứ ba</b>, kỹ năng mềm giúp mỗi người kiểm soát cảm xúc, giữ bình tĩnh trước khó khăn và vượt qua áp lực.  
+  <b>Cuối cùng</b>, kỹ năng mềm còn giúp phát triển tư duy sáng tạo, khả năng lãnh đạo và tinh thần trách nhiệm – những yếu tố không thể thiếu trong thế kỷ 21.</p>
+</div>
+
+<div class="slide">
+  <h1>Hậu Quả Khi Thiếu Kỹ Năng Mềm</h1>
+  <img src="https://cdn.pixabay.com/photo/2017/01/30/18/39/man-2027768_1280.jpg" alt="Thiếu kỹ năng mềm">
+  <p>Một sinh viên có thể học rất giỏi, nhưng nếu thiếu kỹ năng giao tiếp, họ sẽ gặp khó khăn khi phỏng vấn xin việc. Một nhân viên có chuyên môn cao nhưng không biết lắng nghe sẽ dễ xảy ra xung đột trong tập thể. Thiếu kỹ năng quản lý cảm xúc khiến con người dễ rơi vào stress, mâu thuẫn và mất cơ hội thăng tiến. Nhiều người thất bại không phải vì không đủ tài, mà vì thiếu khả năng kết nối và thích nghi với môi trường xung quanh.</p>
+</div>
+
+<div class="slide">
+  <h1>Cách Rèn Luyện Kỹ Năng Mềm</h1>
+  <img src="https://cdn.pixabay.com/photo/2017/08/06/08/22/motivation-2598303_1280.jpg" alt="Rèn luyện kỹ năng mềm">
+  <p>Rèn luyện kỹ năng mềm không thể diễn ra trong ngày một ngày hai. Đó là cả một quá trình trải nghiệm và tự hoàn thiện.  
+  Hãy bắt đầu bằng việc tham gia các câu lạc bộ, tổ chức hoạt động ngoại khóa, nơi chúng ta có thể giao tiếp, làm việc nhóm và học cách lãnh đạo.  
+  Tập trình bày ý tưởng của mình, dám bày tỏ quan điểm trước đám đông, lắng nghe và phản hồi tích cực.  
+  Ngoài ra, hãy đặt mục tiêu rèn luyện từng kỹ năng nhỏ mỗi ngày: quản lý thời gian, kiểm soát cảm xúc, rèn tính kiên nhẫn. Dần dần, kỹ năng mềm sẽ trở thành một phần tự nhiên trong con người bạn.</p>
+</div>
+
+<div class="slide">
+  <h1>Kết Luận</h1>
+  <img src="https://cdn.pixabay.com/photo/2016/03/31/21/18/sunset-1294498_1280.jpg" alt="Kết luận">
+  <p>Kỹ năng mềm chính là ngọn đèn soi sáng con đường tuổi trẻ. Nó giúp chúng ta không chỉ thành công trong công việc mà còn trưởng thành trong cách sống.  
+  Tôi, <b>Lành Quốc Tường</b>, tin rằng: kiến thức là nền móng, nhưng kỹ năng mềm mới là đôi cánh giúp ta bay cao và bay xa hơn.  
+  Vì vậy, tôi kêu gọi tất cả các bạn trẻ – hãy chủ động trau dồi kỹ năng mềm ngay từ hôm nay. Hãy học cách lắng nghe, chia sẻ, cảm thông và hành động.  
+  Bởi tương lai không thuộc về người giỏi nhất, mà thuộc về người biết thích ứng, biết kết nối và biết vươn lên không ngừng.  
+  Xin chân thành cảm ơn quý thầy cô và các bạn đã lắng nghe!</p>
+</div>
+
+<button class="btn" onclick="nextSlide()">Trang tiếp ➜</button>
+
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+
+function nextSlide() {
+  slides[currentSlide].classList.remove('active');
+  currentSlide = (currentSlide + 1) % slides.length;
+  slides[currentSlide].classList.add('active');
+}
+
+// tạo nhiều lá rơi ngẫu nhiên
+for (let i = 0; i < 60; i++) {
+  let leaf = document.createElement('div');
+  leaf.classList.add('leaf');
+  leaf.style.left = Math.random() * 100 + 'vw';
+  leaf.style.animationDuration = (8 + Math.random() * 10) + 's';
+  leaf.style.animationDelay = Math.random() * 5 + 's';
+  document.body.appendChild(leaf);
+}
+</script>
+
+</body>
+</html>
